@@ -18,7 +18,7 @@ Solar-Power-Analysis/
 │
 ├── main.py
 ├── solar.ipynb
-├── Solar Power Generation Analysis – Project Report.pdf
+├── Project Report.pdf
 ├── README.md
 └── LICENSE
 ```
